@@ -1,5 +1,5 @@
 import React,{useState,useEffect} from 'react'
-import { useNavigate ,useLocation} from "react-router-dom"
+import { useNavigate} from "react-router-dom"
 import { useParams } from 'react-router-dom'
 
 const DataIdentifier = () => {
@@ -8,7 +8,7 @@ const DataIdentifier = () => {
     const [shareLink,setShareLink]=useState("")
     const [checkError,setCheckError]=useState(null)
     const navigator=useNavigate()
-    const location=useLocation()
+
     // const selectedTemplate=location.state?.template
     const {template}=useParams()
    
@@ -51,7 +51,7 @@ const DataIdentifier = () => {
         }
         }
         fetchData()
-    },[])
+    },[backendUrl])
     if(checkError===true){
         return(<h2 style={{position:"absolute",top:"50%",left:"50%",transform:"translate(-50%,-50%)"}}>Fill the form first</h2>)
     }

@@ -1,5 +1,5 @@
 import React,{useEffect,useState} from 'react'
-import { useLocation, useNavigate, useParams} from "react-router-dom"
+import { useNavigate, useParams} from "react-router-dom"
 
 const Template2 = () => {
   const [data,setData]=useState(null)
@@ -104,8 +104,8 @@ return(
     <section className='container py-5 text-center'>
       <h2>contacts</h2>
       <p>{data.email}</p>
-      <a href={data.github} className="btn btn-dark me-2">github</a>
-      <a href={data.linkedIn} className="btn btn-dark me-2">LinkedIn</a>
+      <a href={data.github} target="_blank" rel="noreferrer" className="btn btn-dark me-2">github</a>
+      <a href={data.linkedIn} target="_blank" rel="noreferrer" className="btn btn-dark me-2">LinkedIn</a>
     </section>
      {/* modal */}
        {selectedproject && (
@@ -119,8 +119,8 @@ return(
               <div className='modal-body'>
                 <p>{selectedproject.description}</p>
                 <p>{selectedproject.technologies.join(",")}</p>
-                <a href={selectedproject.githubLink} className="btn-btn-success m-2">githubLink</a>
-                <a href={selectedproject.liveLink} className="btn-btn-success m-2">liveLink</a>
+                <a href={selectedproject.githubLink} target="_blank" rel="noreferrer" className="btn-btn-success m-2">githubLink</a>
+                <a href={selectedproject.liveLink} target="_blank" rel="noreferrer" className="btn-btn-success m-2">liveLink</a>
               </div>
 
             </div>

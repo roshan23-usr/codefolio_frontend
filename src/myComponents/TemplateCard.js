@@ -1,7 +1,7 @@
 import React from 'react'
 import Template1 from './templates/Template1.js'
 import Template2 from './templates/Template2.js'
-import { Navigate, useNavigate } from 'react-router-dom'
+import {  useNavigate } from 'react-router-dom'
 import {Link} from "react-router-dom"
 import Footer from './Footer.js'
 

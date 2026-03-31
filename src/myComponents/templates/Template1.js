@@ -1,5 +1,5 @@
 import React,{useEffect,useState} from 'react'
-import { useLocation, useNavigate,Link} from "react-router-dom"
+import { useNavigate} from "react-router-dom"
 import { useParams } from 'react-router-dom'
 
 const Template1 = () => {
@@ -119,8 +119,8 @@ const backendUrl=process.env.REACT_APP_BACKEND_URL
               <div className='modal-body'>
                 <p>{selectedproject.description}</p>
                 <p>{selectedproject.technologies.join(",")}</p>
-                <a href={selectedproject.githubLink} className="btn-btn-success">githubLink</a>
-                <a href={selectedproject.liveLink} className="btn-btn-success">liveLink</a>
+                <a href={selectedproject.githubLink} target="_blank" rel="noreferrer" className="btn-btn-success">githubLink</a>
+                <a href={selectedproject.liveLink} target="_blank" rel="noreferrer" className="btn-btn-success">liveLink</a>
               </div>
 
             </div>
@@ -131,8 +131,8 @@ const backendUrl=process.env.REACT_APP_BACKEND_URL
        <section className="container py-4" id="contact">
         <h2>contact</h2>
         <p>Email :{data.email }</p>
-        <a href={data.github} target='_blank' className="btn btn-dark me-2">Github</a>
-        <a href={data.linkedIn} target='_blank' className="btn btn-dark me-2">linkedIn</a>
+        <a href={data.github} target="_blank" rel="noreferrer" className="btn btn-dark me-2">Github</a>
+        <a href={data.linkedIn} target="_blank" rel="noreferrer" className="btn btn-dark me-2">linkedIn</a>
        </section>
 
        {/* Footer */}
