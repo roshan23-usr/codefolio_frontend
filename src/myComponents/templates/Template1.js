@@ -1,19 +1,19 @@
 import React,{useEffect,useState} from 'react'
-import { useNavigate} from "react-router-dom"
 import { useParams } from 'react-router-dom'
 
 const Template1 = () => {
   const [data,setData]=useState(null)
   const [selectedproject,setSelectedProject]=useState(null)
-  const navigator=useNavigate()
+ 
   // const location=useLocation()
   // const selectedIdentifier=location.state?.identifier
   // console.log(selectedIdentifier)
 const {identifier}=useParams();
 console.log(identifier)
-const backendUrl=process.env.REACT_APP_BACKEND_URL
+
   useEffect(()=>{
     if(!identifier) return
+    const backendUrl=process.env.REACT_APP_BACKEND_URL
     const fetchData=async()=>{
       try {
         const response=await fetch(`${backendUrl}/templateRef/templates`,{

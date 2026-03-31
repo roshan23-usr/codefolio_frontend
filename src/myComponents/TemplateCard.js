@@ -22,7 +22,7 @@ const TemplateCard = () => {
         navigate(`/dataIdentifier/${template}`)
 
     }
-    const cardstyle={flex:"1 1 200px",height:"250px",maxWidth:"250px",minWidth:"180px",cursor:"pointer",margin:"3%",borderRadius:"10%",Color:"#1E293B",backgroundColor:"#F8FAFC",backgroundColor:"linear-gradient(145deg,#1e2936,#0f172a)",boxShadow:"8px 8px 20px rgba(0,0,0,0.6),-8px -8px 20px rgba(255,255,255,0.05)",
+    const cardstyle={flex:"1 1 200px",height:"250px",maxWidth:"250px",minWidth:"180px",cursor:"pointer",margin:"3%",borderRadius:"10%",Color:"#1E293B",backgroundColor:"linear-gradient(145deg,#1e2936,#0f172a)",boxShadow:"8px 8px 20px rgba(0,0,0,0.6),-8px -8px 20px rgba(255,255,255,0.05)",
         display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"space-between"
     }
     const containerStyle={minHeight:"100vh",display:"flex",flexDirection:"column",background:"linear-gradient(145deg, #0f172a, #1e293b)"}

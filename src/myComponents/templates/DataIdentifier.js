@@ -23,15 +23,17 @@ const DataIdentifier = () => {
         const link=`${window.location.origin}/${template}/${identifier}`
         setShareLink(link)
         console.log(link)
+        console.log(shareLink)
 
         navigator(`/${template}/${identifier}`)
 
         
     }
 
-    const backendUrl=process.env.REACT_APP_BACKEND_URL
 
     useEffect(()=>{
+    const backendUrl=process.env.REACT_APP_BACKEND_URL
+
         const fetchData=async()=>{
             try{
             const response=await fetch(`${backendUrl}/referdata/search`,{
@@ -51,7 +53,7 @@ const DataIdentifier = () => {
         }
         }
         fetchData()
-    },[backendUrl])
+    },[])
     if(checkError===true){
         return(<h2 style={{position:"absolute",top:"50%",left:"50%",transform:"translate(-50%,-50%)"}}>Fill the form first</h2>)
     }
