@@ -1,0 +1,21 @@
+#rw{
+    margin: 1%;
+    margin-left: 1%;
+    display: flex;
+    gap: 3%;
+}
+#cl{
+    margin: 1%;
+    margin-left: 1%;
+    display: flex;
+    gap: 3%;
+}
+
+input{
+    border-radius: 5%;
+    text-align: center;
+}
+#refer{
+    display: flex;
+    gap: 2%;
+}
